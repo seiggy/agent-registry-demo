@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AgentRegistry.ApiService/AgentRegistry.ApiService.csproj" />
+  <Project Path="AgentRegistry.AppHost/AgentRegistry.AppHost.csproj" />
+  <Project Path="AgentRegistry.ServiceDefaults/AgentRegistry.ServiceDefaults.csproj" />
+  <Project Path="AgentRegistry.Tests/AgentRegistry.Tests.csproj" />
+  <Project Path="AgentRegistry.Web/AgentRegistry.Web.csproj" />
+</Solution>
